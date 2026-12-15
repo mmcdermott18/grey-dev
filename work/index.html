@@ -3,31 +3,28 @@ title: Work
 layout: work
 ---
 {% for post in site.posts %}
-  {% if post.complete == true %}
-  <article class="work-art">
-    <div class="meta">
-      <!-- <h3><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h3> -->
-      <h3>{{ post.title }}</h3>
-      <h6>{{ post.category }}</h6>
-      <h6>{{ post.time }}</h6>
-      <h6>{{ post.location }}</h6>
-    </div>
-    <div class="slider-container" id="slider-{{forloop.index}}">
-      <div id="project-{{forloop.index}}" class="image-slider">
-        {% assign base = "/assets/images" %}
-        {% for items in post.images %}
-            <img src="{{ base | relative_url }}/{{ post.images[forloop.index0] }}">
-        {% endfor %}
-      </div>
-    </div>
-  </article>
-  {% endif %}
-{% endfor %}
-<hr>
-<h4>additional projects</h4>
-<div class="addpro">
-  {% for post in site.posts %}
-    {% if post.complete == false %}
+  {% if post.location == "main" %}
+    {% if post.has-page == true %}
+    <a href="{{ post.url | relative_url }}">
+      <article class="work-art">
+        <div class="meta">
+          <h3>{{ post.title }}</h3>
+          <h6>{{ post.category }}</h6>
+          <h6>{{ post.time }}</h6>
+          <h6>{{ post.location }}</h6>
+        </div>
+        <div class="slider-container" id="slider-{{forloop.index}}">
+          <div id="project-{{forloop.index}}" class="image-slider">
+            {% assign base = "/assets/images" %}
+            {% for items in post.images %}
+                <img src="{{ base | relative_url }}/{{ post.images[forloop.index0] }}">
+            {% endfor %}
+          </div>
+        </div>
+      </article>
+    </a>
+    {% endif %}
+    {% if post.has-page == false %}
     <article class="work-art">
       <div class="meta">
         <h3>{{ post.title }}</h3>
@@ -35,6 +32,45 @@ layout: work
         <h6>{{ post.time }}</h6>
         <h6>{{ post.location }}</h6>
       </div>
+      <div class="slider-container" id="slider-{{forloop.index}}">
+        <div id="project-{{forloop.index}}" class="image-slider">
+          {% assign base = "/assets/images" %}
+          {% for items in post.images %}
+              <img src="{{ base | relative_url }}/{{ post.images[forloop.index0] }}">
+          {% endfor %}
+        </div>
+      </div>
+    </article>
+    {% endif %}  
+  {% endif %}
+{% endfor %}
+<hr>
+<h4>additional projects</h4>
+<div class="addpro">
+  {% for post in site.posts %}
+    {% if post.location == "additional" %}
+    <article class="work-art">
+      <div class="meta">
+        <h3>{{ post.title }}</h3>
+        <h6>{{ post.category }}</h6>
+        <h6>{{ post.time }}</h6>
+        <h6>{{ post.location }}</h6>
+      </div>
+    </article>
+    {% endif %}
+  {% endfor %}
+</div>
+<hr>
+<h4 id="GREYMatter">GREY Matter Shows</h4>
+<div class="exhibitions">
+  {% for post in site.posts %}
+    {% if post.location == "exhibition" %}
+    <article class="work-show">
+      <h6>{{ post.month }} {{ post.year }}</h6>
+      {% assign base = "/assets/images" %}
+      <img src="{{ base | relative_url }}/{{ post.images }}">
+      <h3>{{ post.title }}</h3>
+      <h4>{{ post.artist }}</h4>
     </article>
     {% endif %}
   {% endfor %}

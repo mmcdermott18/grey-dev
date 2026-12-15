@@ -3,14 +3,42 @@ title: Caretakers Quarters
 category: complete
 time: 2025
 location: Seattle, WA
-images: ["caretakers-001.jpg", "caretakers-002.jpg", "caretakers-003.jpg"]
-complete: true
+images: ["caretakers-013.jpg", "caretakers-010.jpg", "caretakers-014.jpg", "caretakers-006.jpg"]
+location: main
+has-page: true
+nav-extra: "Caretakers Quarters"
 ---
-Kiwifruit (often abbreviated as kiwi), or Chinese gooseberry is the
-edible berry of several species of woody vines in the genus Actinidia.
+![Alt text](/assets/images/caretakers-002.jpg){: .first}
 
-The most common cultivar group of kiwifruit is oval, about the size of
-a large hen's egg (5–8 cm (2.0–3.1 in) in length and 4.5–5.5 cm
-(1.8–2.2 in) in diameter). It has a fibrous, dull greenish-brown skin
-and bright green or golden flesh with rows of tiny, black, edible
-seeds. The fruit has a soft texture, with a sweet and unique flavor.
+GREY is an architecture and design studio founded in 2022 in the Pacific Northwest and practicing nationwide. Led by Garrett Reynolds, the studio provides design services for architecture, interiors, and furniture. 
+{: .intro }
+
+* __Location:__ Seattle
+* __Type:__ Residential
+* __Completion:__ 2025
+{: .details}
+
+![Alt text](/assets/images/caretakers-013.jpg)
+
+![Alt text](/assets/images/caretakers-010.jpg){: .full}
+
+The office works on projects across a range of scales—from smaller exhibitions and custom furniture to single-family residences and complex mixed-use developments—consistently seeking new and creative opportunities.
+
+GREY is dedicated to crafting unique and inspiring spaces. We believe architecture should be a thoughtful response to its unique site, the client's needs, and the surrounding cultural context. Our research-driven process, combined with engaging client dialogue and meticulous attention to detail, leads to unexpected design solutions that inspire curiosity and elevate the everyday experience.
+
+![Alt text](/assets/images/caretakers-011.jpg){: .half}
+![Alt text](/assets/images/caretakers-015.jpg){: .half}
+![Alt text](/assets/images/caretakers-006.jpg)
+
+The office works on projects across a range of scales—from smaller exhibitions and custom furniture to single-family residences and complex mixed-use developments—consistently seeking new and creative opportunities.
+
+GREY is dedicated to crafting unique and inspiring spaces. We believe architecture should be a thoughtful response to its unique site, the client's needs, and the surrounding cultural context. Our research-driven process, combined with engaging client dialogue and meticulous attention to detail, leads to unexpected design solutions that inspire curiosity and elevate the everyday experience.
+
+![Alt text](/assets/images/caretakers-005.jpg){: .seven}
+![Alt text](/assets/images/caretakers-008.jpg){: .three}
+
+The office works on projects across a range of scales—from smaller exhibitions and custom furniture to single-family residences and complex mixed-use developments—consistently seeking new and creative opportunities.
+
+GREY is dedicated to crafting unique and inspiring spaces. We believe architecture should be a thoughtful response to its unique site, the client's needs, and the surrounding cultural context. Our research-driven process, combined with engaging client dialogue and meticulous attention to detail, leads to unexpected design solutions that inspire curiosity and elevate the everyday experience.
+
+![Alt text](/assets/images/caretakers-003.jpg)

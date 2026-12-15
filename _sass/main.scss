@@ -231,6 +231,91 @@ div.image-slider img {
 .meta h6 {
   margin-bottom: 0;
 }
+div.exhibitions {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  column-gap: 20px;
+  row-gap: 40px;
+}
+.work-show {
+  grid-column: span 1;
+}
+.work-show img {
+  max-width: 100%;
+}
+
+// project styles
+main.project {
+  display: grid;
+  grid-template-columns: repeat(10, minmax(0, 1fr));
+  gap: 20px;
+}
+
+main.project img {
+  width: 100%;
+  grid-column: span 10 / span 10;
+  margin: 40px 0;
+}
+
+main.project img.full {
+  width: 100vw;
+  position: relative;
+  left: -150px;
+  margin: 40px 0;
+}
+main.project img.first {
+  margin-top: -45px;
+  width: 100%;
+}
+main.project img.three {
+  grid-column: span 3;
+  margin: 40px 0;
+}
+main.project img.four {
+  grid-column: span 4;
+  margin: 40px 0;
+}
+main.project img.half {
+  grid-column: span 5;
+  margin: 40px 0;
+}
+main.project img.six {
+  grid-column: span 6;
+  margin: 40px 0;
+}
+main.project img.seven {
+  grid-column: span 7;
+  margin: 40px 0;
+}
+main.project h2 {
+  margin-bottom: 0;
+  padding-bottom: 0;
+  z-index: 10;
+  position: relative;
+  grid-column: span 10 / span 10;
+}
+main.project p.intro {
+  grid-column: 1 / 6;
+  width: 100%;
+  font-size: 1.5rem;
+}
+main.project p {
+  grid-column: 1 / -1;
+  width: calc(50% - 20px); /* 50% minus half of the 1rem grid gap */
+  margin: 0;
+  font-size: 1.125rem;
+}
+main.project > .intro, .details {
+  margin: 80px 0;
+}
+
+main.project .details {
+  grid-column: 9 / 11;
+}
+// hides empty paragraph elements generated in jekyll
+p:empty {
+  display: none;
+}
 
 // text styles
 h1 {
@@ -253,8 +338,8 @@ h3 {
   text-transform: uppercase;
   margin-bottom: 0;
 }
-h4 {
-  font-size: 1.5rem;
+.work-show h3 {
+  margin: 10px 0 5px;
 }
 h4 {
   font-size: 1.2rem;
@@ -262,6 +347,9 @@ h4 {
   font-weight: 700;
   letter-spacing: 1px;
   margin: 50px 0 0;
+}
+.work-show h4 {
+  margin: 0;
 }
 h5 {
   font-size: 1rem;
@@ -276,6 +364,9 @@ h6 {
   color: $medium-color;
   font-size: .8rem;
   font-weight: 400;
+}
+.work-show h6 {
+  margin: 5px 0;
 }
 p {
   font-size: 1rem;
@@ -356,16 +447,16 @@ h2 a:hover, h2 a:active {
 h2 a {
   line-height: 1.6rem
 }
-h3 a, h3 a:link, h3 a:visited {
+a h3, a:link h3, a:visited h3 {
   text-decoration: none;
   color: $dark-color;
   border: none;
   transition: all .5s ease;
 }
-h3 a:hover, h3 a:active {
+a:hover h3, a:active h3 {
   border: none;
 }
-h3 a {
+a h3 {
   line-height: 1.6rem
 }
 //footer styles
@@ -402,6 +493,12 @@ footer {
   bottom: 140px;
   left: -25px;
   font-size: 3rem;
+}
+.nav-note {
+  font-size: .8rem;
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 1px;
 }
 #office a, #office a:link, #office a:visited, #work a, #work a:link, #work a:visited {
   font-weight: 700;
