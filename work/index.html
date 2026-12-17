@@ -3,7 +3,7 @@ title: Work
 layout: work
 ---
 {% for post in site.posts %}
-  {% if post.location == "main" %}
+  {% if post.area == "main" %}
     {% if post.has-page == true %}
     <a href="{{ post.url | relative_url }}">
       <article class="work-art">
@@ -48,7 +48,7 @@ layout: work
 <h4>additional projects</h4>
 <div class="addpro">
   {% for post in site.posts %}
-    {% if post.location == "additional" %}
+    {% if post.area == "additional" %}
     <article class="work-art">
       <div class="meta">
         <h3>{{ post.title }}</h3>
@@ -61,16 +61,18 @@ layout: work
   {% endfor %}
 </div>
 <hr>
-<h4 id="GREYMatter">GREY Matter Shows</h4>
+<h3 id="GREYMatter" class="gm">GREY Matter Shows</h3>
 <div class="exhibitions">
+  <p>GREY Matter is an independent gallery space at the entrance to our studio. A pro bono initiative, the gallery offers artists, designers, and makers a platform to share their work within a double-height glass-block space. Through rotating exhibitions and gatherings, GREY Matter fosters creative exchange and an ongoing dialogue around art, design, craft, and the city.</p>
+  <p>GREY Matter welcomes artists, designers, and makers interested in sharing their work. We are particularly interested in work that explores material, process, and new ways of seeing the everyday. If you are interested in exhibiting, we would love to hear from you. Email us at studio@grey-arch.com</p>
   {% for post in site.posts %}
-    {% if post.location == "exhibition" %}
+    {% if post.area == "exhibition" %}
     <article class="work-show">
       <h6>{{ post.month }} {{ post.year }}</h6>
       {% assign base = "/assets/images" %}
       <img src="{{ base | relative_url }}/{{ post.images }}">
-      <h3>{{ post.title }}</h3>
-      <h4>{{ post.artist }}</h4>
+      <h4>{{ post.title }}</h4>
+      <h6>{{ post.artist }}</h6>
     </article>
     {% endif %}
   {% endfor %}

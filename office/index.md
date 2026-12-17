@@ -22,3 +22,18 @@ Garrett is a licensed architect in Washington and California and a LEED-accredit
 Before founding GREY, Garrett gained experience at several acclaimed firms including Olson Kundig and Bohlin Cywinski Jackson in Seattle, and EM2N in Zürich, Switzerland. His project experience spans a diverse range—from a sustainable treehouse in rural West Virginia to an urban mixed-use development in Portland, Oregon, to a large family retreat on California's rugged coastline, alongside numerous custom residential projects both nationally and internationally.
 
 At GREY, Garrett has developed a practice that balances technical rigor with design expression, crafting innovative yet conceptually clear solutions through close collaboration with clients, consultants, and craftspeople. This collaborative approach creates architecture that emerges from careful attention to place, program, and the subtle character of each site.
+
+#### Collaborators
+##### Current
+* Michael McDermott
+* [McDermott Michael](#)
+
+##### Past
+* Michael McDermott
+* [McDermott Michael](#)
+
+#### Press
+* Caretaker's Quarter in the [New York Times](https://www.nytimes.com/) and [Architectural Record](https://www.architecturalrecord.com/)
+
+#### Awards
+* [2026 AIA Seattle Honor Awards](https://aiaseattle.submittable.com/gallery/00c43148-ef8a-4897-849c-e41312259b6f/55339159/): Award of Honor for Caretaker's Quarters

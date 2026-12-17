@@ -4,6 +4,6 @@ category: concept
 time: 2018
 location: Seattle, WA
 images: false
-location: additional
+area: additional
 has-page: false
 ---

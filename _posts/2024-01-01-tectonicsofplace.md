@@ -4,6 +4,6 @@ category: research
 time: 2024
 location: Norway
 images: false
-location: additional
+area: additional
 has-page: false
 ---

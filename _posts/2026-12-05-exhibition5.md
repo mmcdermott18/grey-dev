@@ -4,6 +4,6 @@ month: May
 year: 2026
 artist: Diane Lee
 images: ["gm-005.jpg"]
-location: exhibition
+area: exhibition
 has-page: false
 ---

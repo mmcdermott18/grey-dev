@@ -231,11 +231,18 @@ div.image-slider img {
 .meta h6 {
   margin-bottom: 0;
 }
+#GREYMatter {
+  scroll-margin-top: 120px;
+}
 div.exhibitions {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
   column-gap: 20px;
   row-gap: 40px;
+}
+div.exhibitions p {
+  grid-column: span 2;
+  font-size: 1.125rem;
 }
 .work-show {
   grid-column: span 1;
@@ -250,7 +257,9 @@ main.project {
   grid-template-columns: repeat(10, minmax(0, 1fr));
   gap: 20px;
 }
-
+main.project aside {
+  grid-column: span 3;
+}
 main.project img {
   width: 100%;
   grid-column: span 10 / span 10;
@@ -264,12 +273,32 @@ main.project img.full {
   margin: 40px 0;
 }
 main.project img.first {
-  margin-top: -45px;
+  margin-top: 0;
   width: 100%;
 }
 main.project img.three {
   grid-column: span 3;
   margin: 40px 0;
+  width: 100%;
+  height: calc(100% - 80px);
+  object-fit: cover;
+}
+
+main.project div.three {
+  grid-column: span 3;
+  margin: 40px 0;
+}
+// main.project div.three img {
+//   width: 100%;
+//   height: calc(100% - 80px);
+//   object-fit: cover;
+// }
+main.project div.bg-img {
+  background: no-repeat center center; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
 }
 main.project img.four {
   grid-column: span 4;
@@ -310,7 +339,7 @@ main.project > .intro, .details {
 }
 
 main.project .details {
-  grid-column: 9 / 11;
+  grid-column: 7 / 11;
 }
 // hides empty paragraph elements generated in jekyll
 p:empty {
@@ -338,6 +367,10 @@ h3 {
   text-transform: uppercase;
   margin-bottom: 0;
 }
+h3.gm {
+  margin-bottom: 25px;
+}
+
 .work-show h3 {
   margin: 10px 0 5px;
 }
@@ -349,7 +382,7 @@ h4 {
   margin: 50px 0 0;
 }
 .work-show h4 {
-  margin: 0;
+  margin: 10px 0 0;
 }
 h5 {
   font-size: 1rem;
@@ -366,7 +399,7 @@ h6 {
   font-weight: 400;
 }
 .work-show h6 {
-  margin: 5px 0;
+  margin: 0 0 5px;
 }
 p {
   font-size: 1rem;
@@ -397,6 +430,9 @@ ul {
 }
 li {
   margin: 7px 0;
+}
+.office ul {
+  margin-bottom: 20px;
 }
 
 // .float li {
@@ -429,6 +465,20 @@ a:hover, a:active {
 a {
   line-height: 1.6rem
 }
+
+.light a, .light a:link, .light a:visited {
+  text-decoration: none;
+  color: $dark-color;
+  border-bottom: 1px solid $dark-color;
+  transition: all .5s ease;
+}
+.light a:hover, .light a:active {
+  border-bottom: 1px solid $accent-color;
+}
+.light a {
+  line-height: 1.6rem
+}
+
 .arrow {
 /*  font-weight: 900;*/
   position: relative;
