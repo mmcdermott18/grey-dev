@@ -454,13 +454,13 @@ li {
   margin-left: 5px;
 }
 
-a, a:link, a:visited {
+a, a:link, a:visited, .light footer a, .light footer a:link, .light footer a:visited {
   text-decoration: none;
   color: $light-color;
   border-bottom: 1px solid $light-color;
   transition: all .5s ease;
 }
-a:hover, a:active {
+a:hover, a:active, .light footer a:hover, .light footer a:active {
   border-bottom: 1px solid $accent-color;
 }
 a {
@@ -468,16 +468,11 @@ a {
 }
 
 .light a, .light a:link, .light a:visited {
-  text-decoration: none;
   color: $dark-color;
   border-bottom: 1px solid $dark-color;
-  transition: all .5s ease;
 }
 .light a:hover, .light a:active {
   border-bottom: 1px solid $accent-color;
-}
-.light a {
-  line-height: 1.6rem
 }
 
 .arrow {
